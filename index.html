@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aarish | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Tech Background */
+    body {
+      background: url('https://source.unsplash.com/1600x900/?technology,coding,circuit,cybersecurity') no-repeat center center/cover;
+      background-attachment: fixed;
+      color: #fff;
+    }
+
+    /* Overlay for readability */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.7);
+      z-index: -1;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.85);
+      padding: 15px 50px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 2px solid #00ffcc;
+    }
+
+    nav .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #00ffcc;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00ffcc;
+    }
+
+    /* Hero Section */
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      color: #00ffcc;
+      text-shadow: 0 0 15px #00ffcc;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      color: #fff;
+      opacity: 0.9;
+    }
+
+    /* Section Style */
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 15px;
+      margin-bottom: 40px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2.2rem;
+      color: #00ffcc;
+      text-shadow: 0 0 10px #00ffcc;
+    }
+
+    /* Skills */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .skill {
+      background: rgba(0, 255, 204, 0.15);
+      border: 1px solid #00ffcc;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      font-weight: bold;
+      color: #00ffcc;
+      transition: transform 0.3s ease, background 0.3s;
+    }
+
+    .skill:hover {
+      transform: translateY(-8px);
+      background: rgba(0, 255, 204, 0.3);
+    }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .project {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid #00ffcc;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .project img {
+      width: 100%;
+      display: block;
+    }
+
+    .project-content {
+      padding: 15px;
+    }
+
+    .project h3 {
+      color: #00ffcc;
+      margin-bottom: 10px;
+    }
+
+    .project:hover {
+      transform: scale(1.05);
+    }
+
+    /* Contact */
+    .contact form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact input, .contact textarea {
+      padding: 12px;
+      border: 1px solid #00ffcc;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    .contact button {
+      background: #00ffcc;
+      color: #000;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .contact button:hover {
+      background: #00ffaa;
+    }
+
+    /* Footer */
+    footer {
+      background: rgba(0,0,0,0.9);
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #fff;
+      border-top: 2px solid #00ffcc;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        padding: 15px;
+      }
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Aarish</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home">
+    <div class="content">
+      <h1>Hello, I'm Aarish</h1>
+      <p>Cybersecurity Student | Web Developer | Tech Enthusiast</p>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a passionate cybersecurity student and aspiring web developer with a deep interest in technology, 
+      ethical hacking, and innovative solutions. My goal is to blend my knowledge of security with development 
+      to build safe and efficient applications.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="skill">🌐 HTML, CSS, JavaScript</div>
+      <div class="skill">🐍 Python & Cybersecurity</div>
+      <div class="skill">💻 Linux & Networking</div>
+      <div class="skill">☁️ Cloud & Virtualization</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="https://source.unsplash.com/400x250/?website,code" alt="Project 1">
+        <div class="project-content">
+          <h3>Portfolio Website</h3>
+          <p>A responsive and interactive personal portfolio built with HTML & CSS.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://source.unsplash.com/400x250/?cybersecurity,hacking" alt="Project 2">
+        <div class="project-content">
+          <h3>Cybersecurity Toolkit</h3>
+          <p>A collection of ethical hacking scripts and tools for penetration testing.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://source.unsplash.com/400x250/?automation,python" alt="Project 3">
+        <div class="project-content">
+          <h3>Automation Scripts</h3>
+          <p>Python scripts that automate system monitoring and reporting tasks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Aarish | Built with ❤️ and Technology
+  </footer>
+</body>
+</html>
